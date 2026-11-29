@@ -1,28 +1,28 @@
 class Tt < Formula
   desc "Terminal-UI test runner for polyglot projects"
   homepage "https://github.com/nrf110/test-term"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/nrf110/test-term/releases/download/v0.2.0/tt_0.2.0_darwin_amd64.tar.gz"
-      sha256 "909c9439a71ef93d3a4f2a32e7ed855d6a61bc88a188149b8d08abb23e7a150c"
+      url "https://github.com/nrf110/test-term/releases/download/v0.3.0/tt_0.3.0_darwin_amd64.tar.gz"
+      sha256 "5baada99a2b283963b22694fd5506b042c4e69e11dd1f3f1c9559d5065e33df2"
     end
     on_arm do
-      url "https://github.com/nrf110/test-term/releases/download/v0.2.0/tt_0.2.0_darwin_arm64.tar.gz"
-      sha256 "41b7c89189a066e67c70c2295c81caa09b7bf0dbefc738f291957ea6082fb370"
+      url "https://github.com/nrf110/test-term/releases/download/v0.3.0/tt_0.3.0_darwin_arm64.tar.gz"
+      sha256 "b27bee14b0dc49daa265c755374c7674533c713398e589c70dbc77227c0ae184"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/nrf110/test-term/releases/download/v0.2.0/tt_0.2.0_linux_amd64.tar.gz"
-      sha256 "17656e75919264188004f4ccee0aeb3f3164849843435647d772281f7bb609d1"
+      url "https://github.com/nrf110/test-term/releases/download/v0.3.0/tt_0.3.0_linux_amd64.tar.gz"
+      sha256 "e100817e514385378a91ba7873b87017a003577c020293fb48d19588d762db95"
     end
     on_arm do
-      url "https://github.com/nrf110/test-term/releases/download/v0.2.0/tt_0.2.0_linux_arm64.tar.gz"
-      sha256 "f28c0badc6d4a57b0d4578b877d1ed9dc9e84642184bbaf258be656cc32148ea"
+      url "https://github.com/nrf110/test-term/releases/download/v0.3.0/tt_0.3.0_linux_arm64.tar.gz"
+      sha256 "a7e25b07c78feba9774a4072f7aa5e072dcf5f8d23d605b599ac8594d60e0a0e"
     end
   end
 
@@ -31,6 +31,6 @@ class Tt < Formula
   end
 
   test do
-    assert_match "tt 0.2.0", shell_output("#{bin}/tt --version")
+    assert_match "tt 0.3.0", shell_output("#{bin}/tt --version")
   end
 end
